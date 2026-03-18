@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\bin\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\bin\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\bin\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\bin\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\bin\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\refint\Joquempô (Pedra - Papel - Tesoura).dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\Joquempô (Pedra - Papel - Tesoura).genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Joquempô (Pedra - Papel - Tesoura)\obj\Debug\net10.0-windows\ref\Joquempô (Pedra - Papel - Tesoura).dll
